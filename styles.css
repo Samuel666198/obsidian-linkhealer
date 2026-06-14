@@ -1,0 +1,77 @@
+/* ===== LinkHealer 样式 ===== */
+
+/* 主容器 */
+.linkhealer-header {
+  user-select: none;
+}
+
+.linkhealer-btn {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  transition: opacity 0.2s;
+}
+.linkhealer-btn:hover { opacity: 0.85; }
+.linkhealer-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 分组卡片 */
+.linkhealer-group {
+  animation: fadeIn 0.3s ease;
+}
+
+.linkhealer-group-header:hover {
+  filter: brightness(1.1);
+}
+
+/* 死链卡片 */
+.linkhealer-card {
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.linkhealer-card:hover {
+  border-color: var(--interactive-accent) !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+/* 一键修复按钮 */
+.linkhealer-btn-primary {
+  transition: opacity 0.2s;
+}
+.linkhealer-btn-primary:hover { opacity: 0.85; }
+
+/* 过滤器按钮 */
+.linkhealer-filter-btn {
+  background: transparent;
+  transition: all 0.2s;
+}
+.linkhealer-filter-btn:hover {
+  filter: brightness(1.2);
+}
+
+/* 状态栏 */
+.linkhealer-status-bar {
+  font-size: var(--font-smallest);
+}
+
+/* 动画 */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 侧边栏滚动条美化 */
+.linkhealer-results {
+  overflow-y: auto;
+  max-height: calc(100vh - 200px);
+}
+.linkhealer-results::-webkit-scrollbar {
+  width: 4px;
+}
+.linkhealer-results::-webkit-scrollbar-thumb {
+  background: var(--background-modifier-border);
+  border-radius: 2px;
+}
+
+/* 空状态 */
+.linkhealer-empty {
+  animation: fadeIn 0.4s ease;
+}

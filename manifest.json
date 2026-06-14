@@ -1,0 +1,9 @@
+{
+  "id": "linkhealer",
+  "name": "LinkHealer - 死链修复增强",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "扫描并修复 Obsidian 死链，支持本地 AI (Ollama) 智能辅助修复",
+  "author": "Samuel",
+  "isDesktopOnly": true
+}

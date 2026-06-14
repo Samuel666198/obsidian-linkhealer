@@ -1,0 +1,24 @@
+{
+  "name": "obsidian-linkhealer",
+  "version": "1.0.0",
+  "description": "Obsidian 死链修复增强插件 - AI 辅助死链检测与修复",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": ["obsidian", "plugin", "dead-link", "link-healer"],
+  "author": "Samuel",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^16.11.6",
+    "@typescript-eslint/eslint-plugin": "5.29.0",
+    "@typescript-eslint/parser": "5.29.0",
+    "builtin-modules": "3.3.0",
+    "esbuild": "0.17.3",
+    "obsidian": "latest",
+    "tslib": "2.4.0",
+    "typescript": "4.7.4",
+    "fastest-levenshtein": "^1.0.16"
+  }
+}
